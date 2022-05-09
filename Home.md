@@ -11,3 +11,7 @@ The system consists of:
 3. 
 
 ## Layout/Configuration
+![GLINDA2_internal_annotated](https://user-images.githubusercontent.com/75110520/167452224-2740369e-b17c-4c48-bf1a-39f4d48925a2.jpeg)
+
+
+![other_text](https://github.com/brylind/glinda2_misc/blob/main/GLINDA2_internal_annotated.jpeg)
