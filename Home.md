@@ -12,16 +12,16 @@ The system consists of:
 
 ## Layout/Configuration
 
-# GLINDA 2.0 in Val and Amy Castor's storm chasing vehicle:
+### GLINDA 2.0 in Val and Amy Castor's storm chasing vehicle:
 
 ![GLINDA 2.0 inside the storm chasing vehicle](https://github.com/brylind/glinda2_misc/blob/main/GLINDA2_vals_truck_annoted.jpeg)
 
 
-# GLINDA 2.0 internal components
+### GLINDA 2.0 internal components
 
 ![GLINDA 2.0 compoentns](https://github.com/brylind/glinda2_misc/blob/main/GLINDA2_internal_annotated.jpeg)
 
-## Sample data
+### Sample data
 
 On April 29, 2022, GLINDA 2.0 collecting infrasound data during a tornado event in Andover, KS. Below is the frequency decomposition of the data collected during, before, and after the event.
 ![Andover, KS tornado data collected by GLINDA 2.0](https://github.com/brylind/glinda2_misc/blob/main/andover_torn_freqanal.jpg)
