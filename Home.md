@@ -11,7 +11,7 @@ The system consists of:
 4. Custom PCB (signal conditioning, filtering, and digitization) with ADS1115 ADC
 5. (optional) 4G LTE USB module. However, the GLINDA 2.0 prototype uses the existing WiFi hotspot in the storm chasing vehicle for network connectivity
 
-**GLINDA 2.0 is autonomous. All scripts required to collect acoustic pressure and GPS data, as well as continuously push data to a Google Drive via rclone, are initiated on boot by Systemd services. **
+**GLINDA 2.0 is autonomous. All scripts required to collect acoustic pressure and GPS data, as well as continuously push data to a Google Drive via rclone, are initiated on boot by Systemd services.**
 
 ## Layout/Configuration
 
