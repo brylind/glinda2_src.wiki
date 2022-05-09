@@ -28,3 +28,6 @@ The system consists of:
 
 On April 29, 2022, GLINDA 2.0 collecting infrasound data during a tornado event in Andover, KS. Below is the frequency decomposition of the data collected during, before, and after the event.
 ![Andover, KS tornado data collected by GLINDA 2.0](https://github.com/brylind/glinda2_misc/blob/main/andover_torn_freqanal.jpg)
+
+The radar signature and picture of the tornado that produced this data (picture taken from the dash camera of the storm chaser's vehicle):
+![Radar and picture of Andover, KS tornado](https://github.com/brylind/glinda2_misc/blob/main/radar_and_tornpic.jpg)
